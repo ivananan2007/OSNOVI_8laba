@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Главная — Лабораторная работа №8</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="sticky-wrapper">
+    <header>
+        <h1>Топ Страница Московского Политеха</h1>
+        <p>Псевдоклассы и псевдоэлементы</p>
+        <nav>
+            <a href="form8.html" class="nav-link">Регистрация пользователя </a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="lab-theory">
+            <h2>Лабораторная работа №8: Псевдоклассы и псевдоэлементы</h2>
+            <p><b>Цель:</b> изучить псевдоклассы и псевдоэлементы, получить навыки стилизации элементов с их помощью.</p>
+
+            <div class="flex-container">
+                <div class="flex-item">
+                    <h3>Изученные Псевдоклассы</h3>
+                    <ul class="pseudo-list">
+                        <li><code>:hover</code> — состояние при наведении курсора.</li>
+                        <li><code>:active</code> — состояние элемента в момент клика.</li>
+                        <li><code>:focus</code> — состояние элемента, когда он выбран (фокус ввода).</li>
+                        <li><code>:checked</code> — используется для выбранных чекбоксов и радиокнопок.</li>
+                        <li><code>:required</code> — стилизация обязательных для заполнения полей.</li>
+                        <li><code>:nth-child(even/odd)</code> — выбор четных или нечетных элементов списка.</li>
+                    </ul>
+                </div>
+
+                <div class="flex-item">
+                    <h3>Изученные Псевдоэлементы</h3>
+                    <ul class="pseudo-list">
+                        <li><code>::selection</code> — меняет стиль выделенного пользователем текста.</li>
+                        <li><code>::placeholder</code> — оформление текста-подсказки внутри полей ввода.</li>
+                        <li><code>::marker</code> — стилизация маркера или номера списка.</li>
+                        <li><code>::before</code> / <code>::after</code> — создание декоративного контента до или после элемента.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="media">
+            <h2>Изображение на моей странице</h2>
+            <img src="голубь.png" alt="Белый голубь">
+        </section>
+
+        <div class="flex-container">
+            <div class="flex-item">
+                <h2>Супер лучший список (Четные/Нечетные)</h2>
+                <ul class="styled-list">
+                    <li>Раз (Нечетный)</li>
+                    <li>Два (Четный)</li>
+                    <li>Три (Нечетный)</li>
+                    <li>Четыре (Четный)</li>
+                </ul>
+            </div>
+
+            <div class="flex-item">
+                <h2>Список цифрами</h2>
+                <ol class="styled-list">
+                    <li>Первый пункт</li>
+                    <li>Второй пункт</li>
+                    <li>Третий пункт</li>
+                    <li>Четвертый пункт</li>
+                </ol>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 Московский Политех. Лабораторная работа №8</p>
+    </footer>
+
+</body>
+</html>
